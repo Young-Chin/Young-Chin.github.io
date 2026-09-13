@@ -176,6 +176,11 @@ redirect_from:
           {% assign card_motif = 'motif-signal' %}
           {% assign card_label = 'Memory' %}
           {% assign short_title = 'Know Each Other' %}
+        {% elsif post.title contains 'MiniCPM5-2B' %}
+          {% assign card_palette = 'palette-sky' %}
+          {% assign card_motif = 'motif-orbit' %}
+          {% assign card_label = 'Edge AI' %}
+          {% assign short_title = 'MiniCPM5-2B on M2' %}
         {% endif %}
         <a href="{{ base_path }}{{ post.url }}" class="notion-blog-card notion-blog-card--{{ card_palette }} notion-blog-card--{{ card_motif }} reveal" title="{{ post.title }}">
           <div class="notion-blog-card-image">
