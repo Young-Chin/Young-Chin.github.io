@@ -1,0 +1,20 @@
+{% comment %} 首页博客卡片。参数 post：文章对象；外观配置见 _data/home_posts.yml {% endcomment %}
+{% assign card = nil %}
+{% for entry in site.data.home_posts %}
+  {% if card %}{% break %}{% endif %}
+  {% for keyword in entry.match %}
+    {% if include.post.title contains keyword %}
+      {% assign card = entry %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+<a href="{{ base_path }}{{ include.post.url }}" class="home-post home-post--{{ card.tone | default: 'slate' }}" title="{{ include.post.title | escape }}">
+  <span class="home-post-art home-post-art--{{ card.motif | default: 'frame' }}" aria-hidden="true"></span>
+  <span class="home-post-meta">
+    <span class="home-post-label">{{ card.label | default: 'Notes' }}</span>
+    <time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date: '%b %Y' }}</time>
+  </span>
+  <h3 class="home-post-title">{{ card.title | default: include.post.title | escape }}</h3>
+  <span class="home-post-cta">Read article</span>
+</a>

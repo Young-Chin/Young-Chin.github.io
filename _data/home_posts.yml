@@ -1,0 +1,72 @@
+# 首页博客卡片的外观配置。
+# 按顺序匹配：文章标题包含 match 中任意一个关键词，就使用该条配置；
+# 都不匹配时使用默认样式（标签 Notes、slate 配色、frame 图案、完整标题）。
+#
+# tone : olive | sea | brass | plum | clay | slate
+# motif: orbit | lens | arc | beam | columns | grid | wave | signal | frame
+
+- match: ["智能营销", "Marketing Agent"]
+  title: "Smart Marketing Agent"
+  label: "Agent"
+  tone: clay
+  motif: arc
+
+- match: ["字幕 OCR", "Subtitle OCR"]
+  title: "Video Subtitle OCR"
+  label: "OCR"
+  tone: sea
+  motif: lens
+
+- match: ["05/24"]
+  title: "AIGC Weekly 05/24"
+  label: "AIGC"
+  tone: brass
+  motif: orbit
+
+- match: ["05/17"]
+  title: "AIGC Weekly 05/17"
+  label: "AIGC"
+  tone: plum
+  motif: beam
+
+- match: ["Missing Semester"]
+  title: "The Missing Semester"
+  label: "Learning"
+  tone: brass
+  motif: columns
+
+- match: ["Simplex"]
+  title: "Simplex Method"
+  label: "Math"
+  tone: olive
+  motif: grid
+
+- match: ["Synthetic Image Detection"]
+  title: "Synthetic Image Detection"
+  label: "Research"
+  tone: clay
+  motif: lens
+
+- match: ["Watermark"]
+  title: "Watermark Removal"
+  label: "Vision"
+  tone: sea
+  motif: arc
+
+- match: ["DeepTalk"]
+  title: "DeepTalk Agent"
+  label: "Agent"
+  tone: slate
+  motif: wave
+
+- match: ["Know Each Other"]
+  title: "Know Each Other"
+  label: "Memory"
+  tone: plum
+  motif: signal
+
+- match: ["MiniCPM5-2B"]
+  title: "MiniCPM5-2B on M2"
+  label: "Edge AI"
+  tone: olive
+  motif: orbit
